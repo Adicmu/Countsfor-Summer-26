@@ -2,7 +2,7 @@
   "metadata": {
     "source": "Carnegie Mellon University -- Schedule of Classes",
     "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
-    "last_scrape": "2026-12-01T00:46:22.732499+00:00",
+    "last_scrape": "2026-12-02T01:12:51.131799+00:00",
     "semesters_on_form": [
       {
         "code": "S27",
@@ -2440,9 +2440,9 @@
             {
               "section": "A",
               "mini": "",
-              "days": "TR",
-              "begin_time": "02:00PM",
-              "end_time": "03:20PM",
+              "days": "MW",
+              "begin_time": "03:30PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -2459,7 +2459,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "TR 02:00PM-03:20PM",
+              "days_times": "MW 03:30PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -5326,9 +5326,9 @@
             {
               "section": "A",
               "mini": "",
-              "days": "TR",
-              "begin_time": "02:00PM",
-              "end_time": "03:20PM",
+              "days": "MW",
+              "begin_time": "03:30PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -5345,7 +5345,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "TR 02:00PM-03:20PM",
+              "days_times": "MW 03:30PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -16160,7 +16160,7 @@
         },
         {
           "course_number": "42433",
-          "title": "Neural Technology: Sensing and Stimulation",
+          "title": "Neural Technology: Sensing and Stimulation This Section Cancelled",
           "units": "12",
           "department_code": "BMD",
           "department": "Biomedical Engineering",
@@ -17100,7 +17100,7 @@
         },
         {
           "course_number": "42733",
-          "title": "Neural Technology: Sensing and Stimulation",
+          "title": "Neural Technology: Sensing and Stimulation This Section Cancelled",
           "units": "12",
           "department_code": "BMD",
           "department": "Biomedical Engineering",
@@ -21752,9 +21752,9 @@
             {
               "section": "E",
               "mini": "",
-              "days": "T",
-              "begin_time": "06:30PM",
-              "end_time": "09:50PM",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -21783,7 +21783,7 @@
               "section": "E",
               "modality": "In Person",
               "units": "12",
-              "days_times": "T 06:30PM-09:50PM",
+              "days_times": "TBA",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -24028,6 +24028,44 @@
               "modality": "In Person",
               "units": "6",
               "days_times": "MW 02:00PM-03:50PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
+          "course_number": "47831",
+          "title": "Advanced Integer Programming",
+          "units": "6",
+          "department_code": "BUS",
+          "department": "Business Administration",
+          "sections": [
+            {
+              "section": "A4",
+              "mini": "Y",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A4",
+              "modality": "In Person",
+              "units": "6",
+              "days_times": "TBA",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -37223,6 +37261,16 @@
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
+            },
+            {
+              "section": "Y",
+              "mini": "",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
             }
           ],
           "campus": [
@@ -37510,6 +37558,18 @@
               "semester_code": "S27",
               "campus": "Pittsburgh",
               "section": "X",
+              "modality": "In Person",
+              "units": "3-12",
+              "days_times": "TBA",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            },
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "Y",
               "modality": "In Person",
               "units": "3-12",
               "days_times": "TBA",
@@ -41423,7 +41483,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -41433,16 +41493,6 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "In-person only",
-              "campus": "Pittsburgh"
-            },
-            {
-              "section": "B",
-              "mini": "",
-              "days": "TR",
-              "begin_time": "02:00PM",
               "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
@@ -41454,6 +41504,16 @@
               "days": "TR",
               "begin_time": "02:00PM",
               "end_time": "02:50PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person only",
+              "campus": "Pittsburgh"
+            },
+            {
+              "section": "B",
+              "mini": "",
+              "days": "TR",
+              "begin_time": "02:00PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -41482,7 +41542,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MW 02:00PM-04:50PM",
+              "days_times": "MW 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -41494,19 +41554,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MW 02:00PM-02:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "In-person only"
-            },
-            {
-              "semester": "Spring 2027",
-              "semester_code": "S27",
-              "campus": "Pittsburgh",
-              "section": "B",
-              "modality": "In Person",
-              "units": "12",
-              "days_times": "TR 02:00PM-04:50PM",
+              "days_times": "MW 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -41519,6 +41567,18 @@
               "modality": "In Person",
               "units": "12",
               "days_times": "TR 02:00PM-02:50PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person only"
+            },
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "B",
+              "modality": "In Person",
+              "units": "12",
+              "days_times": "TR 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -72098,6 +72158,44 @@
           "semester_code": "S27"
         },
         {
+          "course_number": "54442",
+          "title": "Costume Design for the Classics",
+          "units": "2",
+          "department_code": "DRA",
+          "department": "Drama",
+          "sections": [
+            {
+              "section": "A3",
+              "mini": "Y",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A3",
+              "modality": "In Person",
+              "units": "2",
+              "days_times": "TBA",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
           "course_number": "54444",
           "title": "Advanced Designer Draping",
           "units": "6",
@@ -88952,6 +89050,44 @@
           "semester_code": "S27"
         },
         {
+          "course_number": "54842",
+          "title": "Costume Design for the Classics",
+          "units": "2",
+          "department_code": "DRA",
+          "department": "Drama",
+          "sections": [
+            {
+              "section": "A3",
+              "mini": "Y",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A3",
+              "modality": "In Person",
+              "units": "2",
+              "days_times": "TBA",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
           "course_number": "54843",
           "title": "Introduction to Show Networking",
           "units": "6",
@@ -94256,7 +94392,7 @@
             {
               "section": "Lec 1",
               "mini": "",
-              "days": "TR",
+              "days": "MW",
               "begin_time": "03:30PM",
               "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
@@ -94285,7 +94421,7 @@
               "section": "Lec 1",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 03:30PM-04:50PM",
+              "days_times": "MW 03:30PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -94466,7 +94602,7 @@
         },
         {
           "course_number": "18412",
-          "title": "Neural Technology:  Sensing and Stimulation",
+          "title": "Neural Technology:  Sensing and Stimulation This Section Cancelled",
           "units": "12",
           "department_code": "ECE",
           "department": "Electrical & Computer Engineering",
@@ -95616,7 +95752,7 @@
         },
         {
           "course_number": "18612",
-          "title": "Neural Technology:  Sensing and Stimulation",
+          "title": "Neural Technology:  Sensing and Stimulation This Section Cancelled",
           "units": "12",
           "department_code": "ECE",
           "department": "Electrical & Computer Engineering",
@@ -96765,6 +96901,44 @@
           "semester_code": "S27"
         },
         {
+          "course_number": "18721",
+          "title": "Advanced Analog Integrated Circuits Design",
+          "units": "12",
+          "department_code": "ECE",
+          "department": "Electrical & Computer Engineering",
+          "sections": [
+            {
+              "section": "A",
+              "mini": "",
+              "days": "MW",
+              "begin_time": "02:00PM",
+              "end_time": "03:50PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A",
+              "modality": "In Person",
+              "units": "12",
+              "days_times": "MW 02:00PM-03:50PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
           "course_number": "18725",
           "title": "Advanced Digital Integrated Circuit Design",
           "units": "12",
@@ -97362,7 +97536,7 @@
             {
               "section": "Lec 1",
               "mini": "",
-              "days": "TR",
+              "days": "MW",
               "begin_time": "03:30PM",
               "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
@@ -97391,7 +97565,7 @@
               "section": "Lec 1",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 03:30PM-04:50PM",
+              "days_times": "MW 03:30PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -101138,9 +101312,9 @@
             {
               "section": "O",
               "mini": "",
-              "days": "MWF",
-              "begin_time": "10:00AM",
-              "end_time": "10:50AM",
+              "days": "TR",
+              "begin_time": "03:30PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -101620,7 +101794,7 @@
               "section": "O",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MWF 10:00AM-10:50AM",
+              "days_times": "TR 03:30PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -132031,6 +132205,16 @@
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
+            },
+            {
+              "section": "ZZ",
+              "mini": "",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
             }
           ],
           "campus": [
@@ -132534,6 +132718,18 @@
               "semester_code": "S27",
               "campus": "Pittsburgh",
               "section": "Z",
+              "modality": "In Person",
+              "units": "1-48",
+              "days_times": "TBA",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            },
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "ZZ",
               "modality": "In Person",
               "units": "1-48",
               "days_times": "TBA",
@@ -142600,6 +142796,82 @@
               "modality": "In Person",
               "units": "12",
               "days_times": "F 01:00PM-01:50PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
+          "course_number": "38813",
+          "title": "Special Topics: First Person - Conversations with Founders and Investors",
+          "units": "3",
+          "department_code": "MCS",
+          "department": "MCS Interdisciplinary",
+          "sections": [
+            {
+              "section": "A3",
+              "mini": "Y",
+              "days": "M",
+              "begin_time": "01:00PM",
+              "end_time": "02:30PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A3",
+              "modality": "In Person",
+              "units": "3",
+              "days_times": "M 01:00PM-02:30PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
+          "course_number": "38814",
+          "title": "Special Topics: First Person - Conversations with Founders and Investors",
+          "units": "3",
+          "department_code": "MCS",
+          "department": "MCS Interdisciplinary",
+          "sections": [
+            {
+              "section": "A4",
+              "mini": "Y",
+              "days": "M",
+              "begin_time": "01:00PM",
+              "end_time": "02:30PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A4",
+              "modality": "In Person",
+              "units": "3",
+              "days_times": "M 01:00PM-02:30PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -160581,6 +160853,16 @@
           "department": "Music",
           "sections": [
             {
+              "section": "A",
+              "mini": "",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            },
+            {
               "section": "B",
               "mini": "",
               "days": "TBA",
@@ -160632,6 +160914,16 @@
             },
             {
               "section": "G",
+              "mini": "",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            },
+            {
+              "section": "H",
               "mini": "",
               "days": "TBA",
               "begin_time": "TBA",
@@ -160679,6 +160971,18 @@
               "semester": "Spring 2027",
               "semester_code": "S27",
               "campus": "Pittsburgh",
+              "section": "A",
+              "modality": "In Person",
+              "units": "3-9",
+              "days_times": "TBA",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            },
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
               "section": "B",
               "modality": "In Person",
               "units": "3-9",
@@ -160740,6 +161044,18 @@
               "semester_code": "S27",
               "campus": "Pittsburgh",
               "section": "G",
+              "modality": "In Person",
+              "units": "3-9",
+              "days_times": "TBA",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            },
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "H",
               "modality": "In Person",
               "units": "3-9",
               "days_times": "TBA",
@@ -162233,6 +162549,16 @@
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
+            },
+            {
+              "section": "C",
+              "mini": "",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
             }
           ],
           "campus": [
@@ -162256,6 +162582,18 @@
               "semester_code": "S27",
               "campus": "Pittsburgh",
               "section": "B",
+              "modality": "In Person",
+              "units": "3-9",
+              "days_times": "TBA",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            },
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "C",
               "modality": "In Person",
               "units": "3-9",
               "days_times": "TBA",
@@ -218145,8 +218483,8 @@
         {
           "code": "BUS",
           "name": "Business Administration",
-          "courses": 196,
-          "sections": 368
+          "courses": 197,
+          "sections": 369
         },
         {
           "code": "CFA",
@@ -218176,7 +218514,7 @@
           "code": "CHE",
           "name": "Chemical Engineering",
           "courses": 37,
-          "sections": 133
+          "sections": 134
         },
         {
           "code": "CMY",
@@ -218217,8 +218555,8 @@
         {
           "code": "DRA",
           "name": "Drama",
-          "courses": 288,
-          "sections": 1134
+          "courses": 290,
+          "sections": 1136
         },
         {
           "code": "ECO",
@@ -218229,8 +218567,8 @@
         {
           "code": "ECE",
           "name": "Electrical & Computer Engineering",
-          "courses": 108,
-          "sections": 225
+          "courses": 109,
+          "sections": 226
         },
         {
           "code": "EPP",
@@ -218308,7 +218646,7 @@
           "code": "LTI",
           "name": "Language Technologies Institute",
           "courses": 53,
-          "sections": 234
+          "sections": 235
         },
         {
           "code": "LCL",
@@ -218319,8 +218657,8 @@
         {
           "code": "MCS",
           "name": "MCS Interdisciplinary",
-          "courses": 13,
-          "sections": 22
+          "courses": 15,
+          "sections": 24
         },
         {
           "code": "MLG",
@@ -218356,7 +218694,7 @@
           "code": "MUS",
           "name": "Music",
           "courses": 319,
-          "sections": 1032
+          "sections": 1035
         },
         {
           "code": "NVS",
@@ -218449,10 +218787,10 @@
           "sections": 43
         }
       ],
-      "scraped_at": "2026-12-01T00:46:22.732499+00:00",
+      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
       "semester_label": "Spring 2027",
-      "total_courses": 3163,
-      "total_sections": 7607
+      "total_courses": 3169,
+      "total_sections": 7618
     },
     "F26": {
       "courses": [
@@ -231078,7 +231416,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -231088,7 +231426,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -231186,7 +231524,7 @@
               "section": "D",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-12:50PM",
+              "days_times": "TR 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -231198,7 +231536,7 @@
               "section": "D",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-04:00PM",
+              "days_times": "TR 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -239122,7 +239460,7 @@
         },
         {
           "course_number": "45940",
-          "title": "Strategic Management and Innovation",
+          "title": "Strategic Business Development & Innovation",
           "units": "6",
           "department_code": "BUS",
           "department": "Business Administration",
@@ -442329,7 +442667,7 @@
           "sections": 50
         }
       ],
-      "scraped_at": "2026-12-01T00:46:22.732499+00:00",
+      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
       "semester_label": "Fall 2026",
       "total_courses": 3244,
       "total_sections": 7796
@@ -460221,7 +460559,7 @@
           "sections": 0
         }
       ],
-      "scraped_at": "2026-12-01T00:46:22.732499+00:00",
+      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
       "semester_label": "Summer 2026",
       "total_courses": 80,
       "total_sections": 739
@@ -472769,7 +473107,7 @@
               "mini": "",
               "days": "MF",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -472779,7 +473117,7 @@
               "mini": "",
               "days": "MF",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -472849,7 +473187,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MF 12:00PM-12:50PM",
+              "days_times": "MF 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -472861,7 +473199,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MF 12:00PM-04:00PM",
+              "days_times": "MF 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -499797,7 +500135,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation Rotation",
               "campus": "Pittsburgh"
@@ -499807,7 +500145,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "04:20PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation Rotation",
               "campus": "Pittsburgh"
@@ -499856,7 +500194,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 02:00PM-02:50PM",
+              "days_times": "MW 02:00PM-04:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation Rotation"
@@ -499868,7 +500206,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 02:00PM-04:20PM",
+              "days_times": "MW 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation Rotation"
@@ -500168,7 +500506,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500178,7 +500516,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500231,7 +500569,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-02:50PM",
+              "days_times": "TR 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500243,7 +500581,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-04:50PM",
+              "days_times": "TR 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -679290,7 +679628,7 @@
           "sections": 39
         }
       ],
-      "scraped_at": "2026-12-01T00:46:22.732499+00:00",
+      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
       "semester_label": "Spring 2026",
       "total_courses": 3208,
       "total_sections": 7604
@@ -692299,7 +692637,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -692309,7 +692647,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -692407,7 +692745,7 @@
               "section": "D",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-12:50PM",
+              "days_times": "TR 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -692419,7 +692757,7 @@
               "section": "D",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-04:00PM",
+              "days_times": "TR 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -717820,7 +718158,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -717830,7 +718168,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -717859,7 +718197,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-02:50PM",
+              "days_times": "TR 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -717871,7 +718209,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-04:50PM",
+              "days_times": "TR 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -901870,7 +902208,7 @@
           "sections": 37
         }
       ],
-      "scraped_at": "2026-12-01T00:46:22.732499+00:00",
+      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
       "semester_label": "Fall 2025",
       "total_courses": 3213,
       "total_sections": 7760
