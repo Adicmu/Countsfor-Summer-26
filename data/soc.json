@@ -2,7 +2,7 @@
   "metadata": {
     "source": "Carnegie Mellon University -- Schedule of Classes",
     "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
-    "last_scrape": "2026-12-02T01:12:51.131799+00:00",
+    "last_scrape": "2026-12-02T09:54:11.547255+00:00",
     "semesters_on_form": [
       {
         "code": "S27",
@@ -12437,7 +12437,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -12447,7 +12447,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -12521,7 +12521,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-12:50PM",
+              "days_times": "TR 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -12533,7 +12533,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-04:00PM",
+              "days_times": "TR 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -40736,6 +40736,16 @@
               "campus": "Pittsburgh"
             },
             {
+              "section": "D",
+              "mini": "",
+              "days": "TR",
+              "begin_time": "08:00PM",
+              "end_time": "08:50PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            },
+            {
               "section": "W",
               "mini": "",
               "days": "UMTWR",
@@ -40795,6 +40805,18 @@
               "modality": "In Person",
               "units": "10",
               "days_times": "TR 07:00PM-07:50PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            },
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "D",
+              "modality": "In Person",
+              "units": "10",
+              "days_times": "TR 08:00PM-08:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -41152,7 +41174,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "07:20PM",
+              "end_time": "08:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -41162,7 +41184,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "08:50PM",
+              "end_time": "07:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -41215,7 +41237,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-07:20PM",
+              "days_times": "MW 06:30PM-08:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -41227,7 +41249,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-08:50PM",
+              "days_times": "MW 06:30PM-07:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -72159,7 +72181,7 @@
         },
         {
           "course_number": "54442",
-          "title": "Costume Design for the Classics",
+          "title": "Costume Design for Dance II",
           "units": "2",
           "department_code": "DRA",
           "department": "Drama",
@@ -89051,7 +89073,7 @@
         },
         {
           "course_number": "54842",
-          "title": "Costume Design for the Classics",
+          "title": "Costume Design for Dance II",
           "units": "2",
           "department_code": "DRA",
           "department": "Drama",
@@ -135567,16 +135589,6 @@
           "department": "Language Technologies Institute",
           "sections": [
             {
-              "section": "A4",
-              "mini": "Y",
-              "days": "W",
-              "begin_time": "07:00PM",
-              "end_time": "08:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "Remote only",
-              "campus": "Pittsburgh"
-            },
-            {
               "section": "B4",
               "mini": "Y",
               "days": "W",
@@ -135591,18 +135603,6 @@
             "Pittsburgh"
           ],
           "offerings": [
-            {
-              "semester": "Spring 2027",
-              "semester_code": "S27",
-              "campus": "Pittsburgh",
-              "section": "A4",
-              "modality": "Remote",
-              "units": "6",
-              "days_times": "W 07:00PM-08:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "Remote only"
-            },
             {
               "semester": "Spring 2027",
               "semester_code": "S27",
@@ -159376,164 +159376,6 @@
           "semester_code": "S27"
         },
         {
-          "course_number": "24880",
-          "title": "AI Agents for Engineers This Section Cancelled",
-          "units": "12",
-          "department_code": "MEG",
-          "department": "Mechanical Engineering",
-          "sections": [
-            {
-              "section": "A",
-              "mini": "",
-              "days": "MW",
-              "begin_time": "08:00PM",
-              "end_time": "08:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "Remote only",
-              "campus": "Pittsburgh"
-            },
-            {
-              "section": "B",
-              "mini": "",
-              "days": "MW",
-              "begin_time": "08:00PM",
-              "end_time": "08:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "Remote only",
-              "campus": "Pittsburgh"
-            }
-          ],
-          "campus": [
-            "Pittsburgh"
-          ],
-          "offerings": [
-            {
-              "semester": "Spring 2027",
-              "semester_code": "S27",
-              "campus": "Pittsburgh",
-              "section": "A",
-              "modality": "Remote",
-              "units": "12",
-              "days_times": "MW 08:00PM-08:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "Remote only"
-            },
-            {
-              "semester": "Spring 2027",
-              "semester_code": "S27",
-              "campus": "Pittsburgh",
-              "section": "B",
-              "modality": "Remote",
-              "units": "12",
-              "days_times": "MW 08:00PM-08:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "Remote only"
-            }
-          ],
-          "semester": "Spring 2027",
-          "semester_code": "S27"
-        },
-        {
-          "course_number": "24887",
-          "title": "Machine Learning & Artificial Intelligence for Engineers",
-          "units": "12",
-          "department_code": "MEG",
-          "department": "Mechanical Engineering",
-          "sections": [
-            {
-              "section": "A",
-              "mini": "",
-              "days": "TR",
-              "begin_time": "08:00PM",
-              "end_time": "08:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "Remote only",
-              "campus": "Pittsburgh"
-            },
-            {
-              "section": "B",
-              "mini": "",
-              "days": "TR",
-              "begin_time": "08:00PM",
-              "end_time": "08:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "Remote only",
-              "campus": "Pittsburgh"
-            }
-          ],
-          "campus": [
-            "Pittsburgh"
-          ],
-          "offerings": [
-            {
-              "semester": "Spring 2027",
-              "semester_code": "S27",
-              "campus": "Pittsburgh",
-              "section": "A",
-              "modality": "Remote",
-              "units": "12",
-              "days_times": "TR 08:00PM-08:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "Remote only"
-            },
-            {
-              "semester": "Spring 2027",
-              "semester_code": "S27",
-              "campus": "Pittsburgh",
-              "section": "B",
-              "modality": "Remote",
-              "units": "12",
-              "days_times": "TR 08:00PM-08:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "Remote only"
-            }
-          ],
-          "semester": "Spring 2027",
-          "semester_code": "S27"
-        },
-        {
-          "course_number": "24888",
-          "title": "Introduction to Deep Learning",
-          "units": "12",
-          "department_code": "MEG",
-          "department": "Mechanical Engineering",
-          "sections": [
-            {
-              "section": "A",
-              "mini": "",
-              "days": "TR",
-              "begin_time": "08:00PM",
-              "end_time": "08:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "Remote only",
-              "campus": "Pittsburgh"
-            }
-          ],
-          "campus": [
-            "Pittsburgh"
-          ],
-          "offerings": [
-            {
-              "semester": "Spring 2027",
-              "semester_code": "S27",
-              "campus": "Pittsburgh",
-              "section": "A",
-              "modality": "Remote",
-              "units": "12",
-              "days_times": "TR 08:00PM-08:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "Remote only"
-            }
-          ],
-          "semester": "Spring 2027",
-          "semester_code": "S27"
-        },
-        {
           "course_number": "24892",
           "title": "Locomotion Seminar",
           "units": "0",
@@ -165511,7 +165353,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "04:00PM",
-              "end_time": "05:20PM",
+              "end_time": "05:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -165521,7 +165363,7 @@
               "mini": "",
               "days": "WF",
               "begin_time": "04:00PM",
-              "end_time": "05:20PM",
+              "end_time": "05:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -165548,7 +165390,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "6",
-              "days_times": "TR 04:00PM-05:20PM",
+              "days_times": "TR 04:00PM-05:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -165560,7 +165402,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "6",
-              "days_times": "WF 04:00PM-05:20PM",
+              "days_times": "WF 04:00PM-05:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -218520,7 +218362,7 @@
           "code": "CMY",
           "name": "Chemistry",
           "courses": 49,
-          "sections": 86
+          "sections": 87
         },
         {
           "code": "CEE",
@@ -218646,7 +218488,7 @@
           "code": "LTI",
           "name": "Language Technologies Institute",
           "courses": 53,
-          "sections": 235
+          "sections": 234
         },
         {
           "code": "LCL",
@@ -218681,8 +218523,8 @@
         {
           "code": "MEG",
           "name": "Mechanical Engineering",
-          "courses": 78,
-          "sections": 162
+          "courses": 75,
+          "sections": 157
         },
         {
           "code": "MED",
@@ -218787,10 +218629,10 @@
           "sections": 43
         }
       ],
-      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
+      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
       "semester_label": "Spring 2027",
-      "total_courses": 3169,
-      "total_sections": 7618
+      "total_courses": 3166,
+      "total_sections": 7613
     },
     "F26": {
       "courses": [
@@ -257866,7 +257708,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -257876,7 +257718,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -257905,7 +257747,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-02:50PM",
+              "days_times": "TR 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -257917,7 +257759,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-04:50PM",
+              "days_times": "TR 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -271197,7 +271039,7 @@
         },
         {
           "course_number": "15659",
-          "title": "Probability & Computing: Randomized Algs and Markov Chains",
+          "title": "Probability & Computing: Randomized Algorithms and Markov Chains",
           "units": "12",
           "department_code": "CS",
           "department": "Computer Science",
@@ -380451,16 +380293,6 @@
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "Remote only",
               "campus": "Pittsburgh"
-            },
-            {
-              "section": "B",
-              "mini": "",
-              "days": "MW",
-              "begin_time": "08:00PM",
-              "end_time": "08:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "Remote only",
-              "campus": "Pittsburgh"
             }
           ],
           "campus": [
@@ -380475,56 +380307,6 @@
               "modality": "Remote",
               "units": "12",
               "days_times": "MW 08:00PM-08:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "Remote only"
-            },
-            {
-              "semester": "Fall 2026",
-              "semester_code": "F26",
-              "campus": "Pittsburgh",
-              "section": "B",
-              "modality": "Remote",
-              "units": "12",
-              "days_times": "MW 08:00PM-08:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "Remote only"
-            }
-          ],
-          "semester": "Fall 2026",
-          "semester_code": "F26"
-        },
-        {
-          "course_number": "24888",
-          "title": "Introduction to Deep Learning",
-          "units": "12",
-          "department_code": "MEG",
-          "department": "Mechanical Engineering",
-          "sections": [
-            {
-              "section": "B",
-              "mini": "",
-              "days": "TR",
-              "begin_time": "08:00PM",
-              "end_time": "09:00PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "Remote only",
-              "campus": "Pittsburgh"
-            }
-          ],
-          "campus": [
-            "Pittsburgh"
-          ],
-          "offerings": [
-            {
-              "semester": "Fall 2026",
-              "semester_code": "F26",
-              "campus": "Pittsburgh",
-              "section": "B",
-              "modality": "Remote",
-              "units": "12",
-              "days_times": "TR 08:00PM-09:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "Remote only"
@@ -442561,8 +442343,8 @@
         {
           "code": "MEG",
           "name": "Mechanical Engineering",
-          "courses": 85,
-          "sections": 171
+          "courses": 84,
+          "sections": 169
         },
         {
           "code": "MED",
@@ -442667,10 +442449,10 @@
           "sections": 50
         }
       ],
-      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
+      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
       "semester_label": "Fall 2026",
-      "total_courses": 3244,
-      "total_sections": 7796
+      "total_courses": 3243,
+      "total_sections": 7794
     },
     "M26": {
       "courses": [
@@ -460559,7 +460341,7 @@
           "sections": 0
         }
       ],
-      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
+      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
       "semester_label": "Summer 2026",
       "total_courses": 80,
       "total_sections": 739
@@ -473107,7 +472889,7 @@
               "mini": "",
               "days": "MF",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -473117,7 +472899,7 @@
               "mini": "",
               "days": "MF",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -473187,7 +472969,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MF 12:00PM-04:00PM",
+              "days_times": "MF 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -473199,7 +472981,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MF 12:00PM-12:50PM",
+              "days_times": "MF 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500135,7 +499917,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "04:20PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation Rotation",
               "campus": "Pittsburgh"
@@ -500145,7 +499927,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation Rotation",
               "campus": "Pittsburgh"
@@ -500155,7 +499937,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "07:20PM",
+              "end_time": "08:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500165,7 +499947,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "08:50PM",
+              "end_time": "07:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500194,7 +499976,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 02:00PM-04:20PM",
+              "days_times": "MW 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation Rotation"
@@ -500206,7 +499988,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 02:00PM-02:50PM",
+              "days_times": "MW 02:00PM-04:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation Rotation"
@@ -500218,7 +500000,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-07:20PM",
+              "days_times": "MW 06:30PM-08:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500230,7 +500012,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-08:50PM",
+              "days_times": "MW 06:30PM-07:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500506,7 +500288,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500516,7 +500298,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500569,7 +500351,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-04:50PM",
+              "days_times": "TR 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500581,7 +500363,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-02:50PM",
+              "days_times": "TR 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -679628,7 +679410,7 @@
           "sections": 39
         }
       ],
-      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
+      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
       "semester_label": "Spring 2026",
       "total_courses": 3208,
       "total_sections": 7604
@@ -902208,7 +901990,7 @@
           "sections": 37
         }
       ],
-      "scraped_at": "2026-12-02T01:12:51.131799+00:00",
+      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
       "semester_label": "Fall 2025",
       "total_courses": 3213,
       "total_sections": 7760

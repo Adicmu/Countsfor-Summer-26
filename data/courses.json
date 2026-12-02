@@ -8013,7 +8013,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 12:00PM-12:50PM",
+          "days_times": "TR 12:00PM-04:00PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -8025,7 +8025,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 12:00PM-04:00PM",
+          "days_times": "TR 12:00PM-12:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -8073,7 +8073,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "MF 12:00PM-04:00PM",
+          "days_times": "MF 12:00PM-12:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -8085,7 +8085,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "MF 12:00PM-12:50PM",
+          "days_times": "MF 12:00PM-04:00PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -19992,6 +19992,18 @@
           "semester": "Spring 2027"
         },
         {
+          "section": "D",
+          "days": "TR",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode": "In-person Expectation",
+          "campus": "Pittsburgh",
+          "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
           "section": "W",
           "days": "UMTWR",
           "begin_time": "",
@@ -20207,6 +20219,18 @@
           "modality": "In Person",
           "units": "10",
           "days_times": "TR 07:00PM-07:50PM",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person Expectation"
+        },
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Pittsburgh",
+          "section": "D",
+          "modality": "In Person",
+          "units": "10",
+          "days_times": "TR 08:00PM-08:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation"
@@ -21767,7 +21791,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-07:20PM",
+          "days_times": "MW 06:30PM-08:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21779,7 +21803,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-08:50PM",
+          "days_times": "MW 06:30PM-07:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21803,7 +21827,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 02:00PM-04:20PM",
+          "days_times": "MW 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation Rotation"
@@ -21815,7 +21839,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 02:00PM-02:50PM",
+          "days_times": "MW 02:00PM-04:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation Rotation"
@@ -21827,7 +21851,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-07:20PM",
+          "days_times": "MW 06:30PM-08:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21839,7 +21863,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-08:50PM",
+          "days_times": "MW 06:30PM-07:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23332,7 +23356,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-02:50PM",
+          "days_times": "TR 02:00PM-04:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23344,7 +23368,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-04:50PM",
+          "days_times": "TR 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23392,7 +23416,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-04:50PM",
+          "days_times": "TR 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23404,7 +23428,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-02:50PM",
+          "days_times": "TR 02:00PM-04:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -378759,42 +378783,6 @@
           "delivery_mode": "Remote only",
           "campus": "Pittsburgh",
           "modality": "Remote",
-          "semester_code": "S27",
-          "semester": "Spring 2027"
-        },
-        {
-          "section": "B",
-          "days": "MW",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode": "Remote only",
-          "campus": "Pittsburgh",
-          "modality": "Remote",
-          "semester_code": "S27",
-          "semester": "Spring 2027"
-        },
-        {
-          "section": "A",
-          "days": "MW",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode": "Remote only",
-          "campus": "Pittsburgh",
-          "modality": "Remote",
-          "semester_code": "F26",
-          "semester": "Fall 2026"
-        },
-        {
-          "section": "B",
-          "days": "MW",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode": "Remote only",
-          "campus": "Pittsburgh",
-          "modality": "Remote",
           "semester_code": "F26",
           "semester": "Fall 2026"
         },
@@ -378813,46 +378801,10 @@
       ],
       "offerings": [
         {
-          "semester": "Spring 2027",
-          "semester_code": "S27",
-          "campus": "Pittsburgh",
-          "section": "A",
-          "modality": "Remote",
-          "units": "12",
-          "days_times": "MW 08:00PM-08:50PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "Remote only"
-        },
-        {
-          "semester": "Spring 2027",
-          "semester_code": "S27",
-          "campus": "Pittsburgh",
-          "section": "B",
-          "modality": "Remote",
-          "units": "12",
-          "days_times": "MW 08:00PM-08:50PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "Remote only"
-        },
-        {
           "semester": "Fall 2026",
           "semester_code": "F26",
           "campus": "Pittsburgh",
           "section": "A",
-          "modality": "Remote",
-          "units": "12",
-          "days_times": "MW 08:00PM-08:50PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "Remote only"
-        },
-        {
-          "semester": "Fall 2026",
-          "semester_code": "F26",
-          "campus": "Pittsburgh",
-          "section": "B",
           "modality": "Remote",
           "units": "12",
           "days_times": "MW 08:00PM-08:50PM",
@@ -378905,59 +378857,11 @@
           "delivery_mode": "Remote only",
           "campus": "Pittsburgh",
           "modality": "Remote",
-          "semester_code": "S27",
-          "semester": "Spring 2027"
-        },
-        {
-          "section": "B",
-          "days": "TR",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode": "Remote only",
-          "campus": "Pittsburgh",
-          "modality": "Remote",
-          "semester_code": "F26",
-          "semester": "Fall 2026"
-        },
-        {
-          "section": "A",
-          "days": "TR",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode": "Remote only",
-          "campus": "Pittsburgh",
-          "modality": "Remote",
           "semester_code": "S26",
           "semester": "Spring 2026"
         }
       ],
       "offerings": [
-        {
-          "semester": "Spring 2027",
-          "semester_code": "S27",
-          "campus": "Pittsburgh",
-          "section": "A",
-          "modality": "Remote",
-          "units": "12",
-          "days_times": "TR 08:00PM-08:50PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "Remote only"
-        },
-        {
-          "semester": "Fall 2026",
-          "semester_code": "F26",
-          "campus": "Pittsburgh",
-          "section": "B",
-          "modality": "Remote",
-          "units": "12",
-          "days_times": "TR 08:00PM-09:00PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "Remote only"
-        },
         {
           "semester": "Spring 2026",
           "semester_code": "S26",
@@ -585163,7 +585067,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "6",
-          "days_times": "TR 04:00PM-05:20PM",
+          "days_times": "TR 04:00PM-05:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation"
@@ -585175,7 +585079,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "6",
-          "days_times": "WF 04:00PM-05:20PM",
+          "days_times": "WF 04:00PM-05:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation"
@@ -796346,18 +796250,6 @@
       },
       "soc_sections": [
         {
-          "section": "A4",
-          "days": "W",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode": "Remote only",
-          "campus": "Pittsburgh",
-          "modality": "Remote",
-          "semester_code": "S27",
-          "semester": "Spring 2027"
-        },
-        {
           "section": "B4",
           "days": "W",
           "begin_time": "",
@@ -796383,18 +796275,6 @@
         }
       ],
       "offerings": [
-        {
-          "semester": "Spring 2027",
-          "semester_code": "S27",
-          "campus": "Pittsburgh",
-          "section": "A4",
-          "modality": "Remote",
-          "units": "6",
-          "days_times": "W 07:00PM-08:50PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "Remote only"
-        },
         {
           "semester": "Spring 2027",
           "semester_code": "S27",
@@ -825029,30 +824909,6 @@
           "delivery_mode": "Remote only",
           "campus": "Pittsburgh",
           "modality": "Remote",
-          "semester_code": "S27",
-          "semester": "Spring 2027"
-        },
-        {
-          "section": "B",
-          "days": "TR",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode": "Remote only",
-          "campus": "Pittsburgh",
-          "modality": "Remote",
-          "semester_code": "S27",
-          "semester": "Spring 2027"
-        },
-        {
-          "section": "A",
-          "days": "TR",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode": "Remote only",
-          "campus": "Pittsburgh",
-          "modality": "Remote",
           "semester_code": "S26",
           "semester": "Spring 2026"
         },
@@ -825070,30 +824926,6 @@
         }
       ],
       "offerings": [
-        {
-          "semester": "Spring 2027",
-          "semester_code": "S27",
-          "campus": "Pittsburgh",
-          "section": "A",
-          "modality": "Remote",
-          "units": "12",
-          "days_times": "TR 08:00PM-08:50PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "Remote only"
-        },
-        {
-          "semester": "Spring 2027",
-          "semester_code": "S27",
-          "campus": "Pittsburgh",
-          "section": "B",
-          "modality": "Remote",
-          "units": "12",
-          "days_times": "TR 08:00PM-08:50PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "Remote only"
-        },
         {
           "semester": "Spring 2026",
           "semester_code": "S26",
