@@ -7705,7 +7705,7 @@
           "section": "D",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 12:00PM-04:00PM",
+          "days_times": "TR 12:00PM-12:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -7717,7 +7717,7 @@
           "section": "D",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 12:00PM-12:50PM",
+          "days_times": "TR 12:00PM-04:00PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -8073,7 +8073,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "MF 12:00PM-12:50PM",
+          "days_times": "MF 12:00PM-04:00PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -8085,7 +8085,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "MF 12:00PM-04:00PM",
+          "days_times": "MF 12:00PM-12:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21537,7 +21537,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-08:50PM",
+          "days_times": "MW 06:30PM-07:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21549,7 +21549,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-07:20PM",
+          "days_times": "MW 06:30PM-08:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21791,7 +21791,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-08:50PM",
+          "days_times": "MW 06:30PM-07:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21803,7 +21803,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-07:20PM",
+          "days_times": "MW 06:30PM-08:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21827,7 +21827,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 02:00PM-02:50PM",
+          "days_times": "MW 02:00PM-04:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation Rotation"
@@ -21839,7 +21839,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 02:00PM-04:20PM",
+          "days_times": "MW 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation Rotation"
@@ -21851,7 +21851,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-08:50PM",
+          "days_times": "MW 06:30PM-07:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21863,7 +21863,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 06:30PM-07:20PM",
+          "days_times": "MW 06:30PM-08:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23356,7 +23356,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-04:50PM",
+          "days_times": "TR 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23368,7 +23368,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-02:50PM",
+          "days_times": "TR 02:00PM-04:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23392,7 +23392,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "MW 02:00PM-02:50PM",
+          "days_times": "MW 02:00PM-04:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23404,19 +23404,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "MW 02:00PM-04:50PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "In-person only"
-        },
-        {
-          "semester": "Spring 2026",
-          "semester_code": "S26",
-          "campus": "Pittsburgh",
-          "section": "B",
-          "modality": "In Person",
-          "units": "12",
-          "days_times": "TR 02:00PM-02:50PM",
+          "days_times": "MW 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23429,6 +23417,18 @@
           "modality": "In Person",
           "units": "12",
           "days_times": "TR 02:00PM-04:50PM",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person only"
+        },
+        {
+          "semester": "Spring 2026",
+          "semester_code": "S26",
+          "campus": "Pittsburgh",
+          "section": "B",
+          "modality": "In Person",
+          "units": "12",
+          "days_times": "TR 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -103456,7 +103456,19 @@
       "soc_sections": [
         {
           "section": "W3",
-          "days": "TBA",
+          "days": "M",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Doha, Qatar",
+          "delivery_mode": "In-person + remote",
+          "campus": "Qatar",
+          "modality": "Hybrid",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
+          "section": "W3",
+          "days": "UWRS",
           "begin_time": "",
           "end_time": "",
           "location": "Doha, Qatar",
@@ -103475,7 +103487,19 @@
           "section": "W3",
           "modality": "Hybrid",
           "units": "3",
-          "days_times": "TBA",
+          "days_times": "M 08:00PM-10:00PM",
+          "instructor": "",
+          "location": "Doha, Qatar",
+          "delivery_mode_raw": "In-person + remote"
+        },
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Qatar",
+          "section": "W3",
+          "modality": "Hybrid",
+          "units": "3",
+          "days_times": "UWRS 07:00PM-09:00PM",
           "instructor": "",
           "location": "Doha, Qatar",
           "delivery_mode_raw": "In-person + remote"
@@ -149946,18 +149970,6 @@
       },
       "soc_sections": [
         {
-          "section": "A",
-          "days": "MWF",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode": "In-person Expectation",
-          "campus": "Pittsburgh",
-          "modality": "In Person",
-          "semester_code": "S27",
-          "semester": "Spring 2027"
-        },
-        {
           "section": "E",
           "days": "MWF",
           "begin_time": "",
@@ -150213,18 +150225,6 @@
       "soc_title": "Reading and Writing in an Academic Context",
       "soc_department": "English",
       "offerings": [
-        {
-          "semester": "Spring 2027",
-          "semester_code": "S27",
-          "campus": "Pittsburgh",
-          "section": "A",
-          "modality": "In Person",
-          "units": "9",
-          "days_times": "MWF 12:00PM-12:50PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "In-person Expectation"
-        },
         {
           "semester": "Fall 2026",
           "semester_code": "F26",
@@ -240306,11 +240306,59 @@
           "delivery_mode": "In-person only",
           "campus": "Qatar",
           "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
+          "section": "X",
+          "days": "TBA",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Doha, Qatar",
+          "delivery_mode": "In-person Expectation",
+          "campus": "Qatar",
+          "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
+          "section": "W",
+          "days": "TBA",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Doha, Qatar",
+          "delivery_mode": "In-person only",
+          "campus": "Qatar",
+          "modality": "In Person",
           "semester_code": "S26",
           "semester": "Spring 2026"
         }
       ],
       "offerings": [
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Qatar",
+          "section": "W",
+          "modality": "In Person",
+          "units": "VAR",
+          "days_times": "TBA",
+          "instructor": "",
+          "location": "Doha, Qatar",
+          "delivery_mode_raw": "In-person only"
+        },
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Qatar",
+          "section": "X",
+          "modality": "In Person",
+          "units": "VAR",
+          "days_times": "TBA",
+          "instructor": "",
+          "location": "Doha, Qatar",
+          "delivery_mode_raw": "In-person Expectation"
+        },
         {
           "semester": "Spring 2026",
           "semester_code": "S26",
@@ -790210,7 +790258,7 @@
         },
         {
           "section": "B",
-          "days": "TBA",
+          "days": "TR",
           "begin_time": "",
           "end_time": "",
           "location": "Doha, Qatar",
@@ -790265,7 +790313,7 @@
           "section": "B",
           "modality": "Hybrid",
           "units": "9",
-          "days_times": "TBA",
+          "days_times": "TR 04:00PM-05:20PM",
           "instructor": "",
           "location": "Doha, Qatar",
           "delivery_mode_raw": "In-person + remote"
@@ -846811,7 +846859,7 @@
       "soc_sections": [
         {
           "section": "A3",
-          "days": "MW",
+          "days": "TR",
           "begin_time": "",
           "end_time": "",
           "location": "Pittsburgh, Pennsylvania",
@@ -846842,7 +846890,7 @@
           "section": "A3",
           "modality": "In Person",
           "units": "6",
-          "days_times": "MW 02:00PM-03:50PM",
+          "days_times": "TR 10:00AM-11:50AM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation"
@@ -958727,7 +958775,7 @@
       "soc_sections": [
         {
           "section": "W3",
-          "days": "TBA",
+          "days": "UMW",
           "begin_time": "",
           "end_time": "",
           "location": "Doha, Qatar",
@@ -958746,7 +958794,7 @@
           "section": "W3",
           "modality": "Hybrid",
           "units": "3",
-          "days_times": "TBA",
+          "days_times": "UMW 06:00PM-07:30PM",
           "instructor": "",
           "location": "Doha, Qatar",
           "delivery_mode_raw": "In-person + remote"
@@ -969379,7 +969427,7 @@
       "soc_sections": [
         {
           "section": "W3",
-          "days": "TBA",
+          "days": "UTR",
           "begin_time": "",
           "end_time": "",
           "location": "Doha, Qatar",
@@ -969398,7 +969446,7 @@
           "section": "W3",
           "modality": "Hybrid",
           "units": "3",
-          "days_times": "TBA",
+          "days_times": "UTR 06:00PM-07:30PM",
           "instructor": "",
           "location": "Doha, Qatar",
           "delivery_mode_raw": "In-person + remote"
@@ -969430,7 +969478,7 @@
       "soc_sections": [
         {
           "section": "W4",
-          "days": "TBA",
+          "days": "UTW",
           "begin_time": "",
           "end_time": "",
           "location": "Doha, Qatar",
@@ -969461,7 +969509,7 @@
           "section": "W4",
           "modality": "Hybrid",
           "units": "3",
-          "days_times": "TBA",
+          "days_times": "UTW 06:00PM-07:30PM",
           "instructor": "",
           "location": "Doha, Qatar",
           "delivery_mode_raw": "In-person + remote"
@@ -969504,7 +969552,7 @@
       "soc_sections": [
         {
           "section": "W4",
-          "days": "TBA",
+          "days": "UTW",
           "begin_time": "",
           "end_time": "",
           "location": "Doha, Qatar",
@@ -969523,7 +969571,7 @@
           "section": "W4",
           "modality": "Hybrid",
           "units": "3",
-          "days_times": "TBA",
+          "days_times": "UTW 06:00PM-07:30PM",
           "instructor": "",
           "location": "Doha, Qatar",
           "delivery_mode_raw": "In-person + remote"
@@ -974604,7 +974652,7 @@
       "soc_sections": [
         {
           "section": "A4",
-          "days": "TBA",
+          "days": "TR",
           "begin_time": "",
           "end_time": "",
           "location": "Pittsburgh, Pennsylvania",
@@ -974623,7 +974671,7 @@
           "section": "A4",
           "modality": "In Person",
           "units": "6",
-          "days_times": "TBA",
+          "days_times": "TR 10:00AM-11:50AM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation"

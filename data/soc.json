@@ -2,7 +2,7 @@
   "metadata": {
     "source": "Carnegie Mellon University -- Schedule of Classes",
     "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
-    "last_scrape": "2026-12-02T09:54:11.547255+00:00",
+    "last_scrape": "2026-12-03T06:14:00.703880+00:00",
     "semesters_on_form": [
       {
         "code": "S27",
@@ -24008,9 +24008,9 @@
             {
               "section": "A3",
               "mini": "Y",
-              "days": "MW",
-              "begin_time": "02:00PM",
-              "end_time": "03:50PM",
+              "days": "TR",
+              "begin_time": "10:00AM",
+              "end_time": "11:50AM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -24027,7 +24027,7 @@
               "section": "A3",
               "modality": "In Person",
               "units": "6",
-              "days_times": "MW 02:00PM-03:50PM",
+              "days_times": "TR 10:00AM-11:50AM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -24046,9 +24046,9 @@
             {
               "section": "A4",
               "mini": "Y",
-              "days": "TBA",
-              "begin_time": "TBA",
-              "end_time": "TBA",
+              "days": "TR",
+              "begin_time": "10:00AM",
+              "end_time": "11:50AM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -24065,7 +24065,7 @@
               "section": "A4",
               "modality": "In Person",
               "units": "6",
-              "days_times": "TBA",
+              "days_times": "TR 10:00AM-11:50AM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -36880,6 +36880,66 @@
           "semester_code": "S27"
         },
         {
+          "course_number": "99402",
+          "title": "ePortfolio/Capstone",
+          "units": "VAR",
+          "department_code": "CMU",
+          "department": "Carnegie Mellon University-Wide Studies",
+          "sections": [
+            {
+              "section": "W",
+              "mini": "",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Doha, Qatar",
+              "delivery_mode": "In-person only",
+              "campus": "Qatar"
+            },
+            {
+              "section": "X",
+              "mini": "",
+              "days": "TBA",
+              "begin_time": "TBA",
+              "end_time": "TBA",
+              "location": "Doha, Qatar",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Qatar"
+            }
+          ],
+          "campus": [
+            "Qatar"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Qatar",
+              "section": "W",
+              "modality": "In Person",
+              "units": "VAR",
+              "days_times": "TBA",
+              "instructor": "",
+              "location": "Doha, Qatar",
+              "delivery_mode_raw": "In-person only"
+            },
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Qatar",
+              "section": "X",
+              "modality": "In Person",
+              "units": "VAR",
+              "days_times": "TBA",
+              "instructor": "",
+              "location": "Doha, Qatar",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
           "course_number": "06051",
           "title": "Study Abroad",
           "units": "0,36-48",
@@ -41015,9 +41075,9 @@
             {
               "section": "B",
               "mini": "",
-              "days": "TBA",
-              "begin_time": "TBA",
-              "end_time": "TBA",
+              "days": "TR",
+              "begin_time": "04:00PM",
+              "end_time": "05:20PM",
               "location": "Doha, Qatar",
               "delivery_mode": "In-person + remote",
               "campus": "Qatar"
@@ -41047,7 +41107,7 @@
               "section": "B",
               "modality": "Hybrid",
               "units": "9",
-              "days_times": "TBA",
+              "days_times": "TR 04:00PM-05:20PM",
               "instructor": "",
               "location": "Doha, Qatar",
               "delivery_mode_raw": "In-person + remote"
@@ -41174,7 +41234,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "08:50PM",
+              "end_time": "07:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -41184,7 +41244,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "07:20PM",
+              "end_time": "08:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -41237,7 +41297,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-08:50PM",
+              "days_times": "MW 06:30PM-07:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -41249,7 +41309,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-07:20PM",
+              "days_times": "MW 06:30PM-08:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -100977,44 +101037,6 @@
           "semester_code": "S27"
         },
         {
-          "course_number": "76100",
-          "title": "Reading and Writing in an Academic Context",
-          "units": "9",
-          "department_code": "ENG",
-          "department": "English",
-          "sections": [
-            {
-              "section": "A",
-              "mini": "",
-              "days": "MWF",
-              "begin_time": "12:00PM",
-              "end_time": "12:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "In-person Expectation",
-              "campus": "Pittsburgh"
-            }
-          ],
-          "campus": [
-            "Pittsburgh"
-          ],
-          "offerings": [
-            {
-              "semester": "Spring 2027",
-              "semester_code": "S27",
-              "campus": "Pittsburgh",
-              "section": "A",
-              "modality": "In Person",
-              "units": "9",
-              "days_times": "MWF 12:00PM-12:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "In-person Expectation"
-            }
-          ],
-          "semester": "Spring 2027",
-          "semester_code": "S27"
-        },
-        {
           "course_number": "76101",
           "title": "Interpretation and Argument",
           "units": "9",
@@ -137394,7 +137416,7 @@
         },
         {
           "course_number": "82182",
-          "title": "Everyday Creativity: Craft, Making, Language, and Community",
+          "title": "Everyday Creativity: Craft Making, Language, and Community",
           "units": "9",
           "department_code": "LCL",
           "department": "Languages Cultures & Appl Linguistics",
@@ -141889,9 +141911,9 @@
             {
               "section": "W3",
               "mini": "Y",
-              "days": "TBA",
-              "begin_time": "TBA",
-              "end_time": "TBA",
+              "days": "UTR",
+              "begin_time": "06:00PM",
+              "end_time": "07:30PM",
               "location": "Doha, Qatar",
               "delivery_mode": "In-person + remote",
               "campus": "Qatar"
@@ -141908,7 +141930,7 @@
               "section": "W3",
               "modality": "Hybrid",
               "units": "3",
-              "days_times": "TBA",
+              "days_times": "UTR 06:00PM-07:30PM",
               "instructor": "",
               "location": "Doha, Qatar",
               "delivery_mode_raw": "In-person + remote"
@@ -141927,9 +141949,9 @@
             {
               "section": "W4",
               "mini": "Y",
-              "days": "TBA",
-              "begin_time": "TBA",
-              "end_time": "TBA",
+              "days": "UTW",
+              "begin_time": "06:00PM",
+              "end_time": "07:30PM",
               "location": "Doha, Qatar",
               "delivery_mode": "In-person + remote",
               "campus": "Qatar"
@@ -141946,7 +141968,7 @@
               "section": "W4",
               "modality": "Hybrid",
               "units": "3",
-              "days_times": "TBA",
+              "days_times": "UTW 06:00PM-07:30PM",
               "instructor": "",
               "location": "Doha, Qatar",
               "delivery_mode_raw": "In-person + remote"
@@ -141965,9 +141987,9 @@
             {
               "section": "W4",
               "mini": "Y",
-              "days": "TBA",
-              "begin_time": "TBA",
-              "end_time": "TBA",
+              "days": "UTW",
+              "begin_time": "06:00PM",
+              "end_time": "07:30PM",
               "location": "Doha, Qatar",
               "delivery_mode": "In-person + remote",
               "campus": "Qatar"
@@ -141984,7 +142006,7 @@
               "section": "W4",
               "modality": "Hybrid",
               "units": "3",
-              "days_times": "TBA",
+              "days_times": "UTW 06:00PM-07:30PM",
               "instructor": "",
               "location": "Doha, Qatar",
               "delivery_mode_raw": "In-person + remote"
@@ -187449,9 +187471,19 @@
             {
               "section": "W3",
               "mini": "Y",
-              "days": "TBA",
-              "begin_time": "TBA",
-              "end_time": "TBA",
+              "days": "M",
+              "begin_time": "08:00PM",
+              "end_time": "10:00PM",
+              "location": "Doha, Qatar",
+              "delivery_mode": "In-person + remote",
+              "campus": "Qatar"
+            },
+            {
+              "section": "W3",
+              "mini": "Y",
+              "days": "UWRS",
+              "begin_time": "07:00PM",
+              "end_time": "09:00PM",
               "location": "Doha, Qatar",
               "delivery_mode": "In-person + remote",
               "campus": "Qatar"
@@ -187468,7 +187500,19 @@
               "section": "W3",
               "modality": "Hybrid",
               "units": "3",
-              "days_times": "TBA",
+              "days_times": "M 08:00PM-10:00PM",
+              "instructor": "",
+              "location": "Doha, Qatar",
+              "delivery_mode_raw": "In-person + remote"
+            },
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Qatar",
+              "section": "W3",
+              "modality": "Hybrid",
+              "units": "3",
+              "days_times": "UWRS 07:00PM-09:00PM",
               "instructor": "",
               "location": "Doha, Qatar",
               "delivery_mode_raw": "In-person + remote"
@@ -212394,9 +212438,9 @@
             {
               "section": "W3",
               "mini": "Y",
-              "days": "TBA",
-              "begin_time": "TBA",
-              "end_time": "TBA",
+              "days": "UMW",
+              "begin_time": "06:00PM",
+              "end_time": "07:30PM",
               "location": "Doha, Qatar",
               "delivery_mode": "In-person + remote",
               "campus": "Qatar"
@@ -212413,7 +212457,7 @@
               "section": "W3",
               "modality": "Hybrid",
               "units": "3",
-              "days_times": "TBA",
+              "days_times": "UMW 06:00PM-07:30PM",
               "instructor": "",
               "location": "Doha, Qatar",
               "delivery_mode_raw": "In-person + remote"
@@ -218349,8 +218393,8 @@
         {
           "code": "CMU",
           "name": "Carnegie Mellon University-Wide Studies",
-          "courses": 32,
-          "sections": 62
+          "courses": 33,
+          "sections": 64
         },
         {
           "code": "CHE",
@@ -218421,8 +218465,8 @@
         {
           "code": "ENG",
           "name": "English",
-          "courses": 118,
-          "sections": 248
+          "courses": 117,
+          "sections": 247
         },
         {
           "code": "ETC",
@@ -218536,7 +218580,7 @@
           "code": "MUS",
           "name": "Music",
           "courses": 319,
-          "sections": 1035
+          "sections": 1036
         },
         {
           "code": "NVS",
@@ -218629,10 +218673,10 @@
           "sections": 43
         }
       ],
-      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
+      "scraped_at": "2026-12-03T06:14:00.703880+00:00",
       "semester_label": "Spring 2027",
       "total_courses": 3166,
-      "total_sections": 7613
+      "total_sections": 7615
     },
     "F26": {
       "courses": [
@@ -257708,7 +257752,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -257718,7 +257762,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -257747,7 +257791,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-04:50PM",
+              "days_times": "TR 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -257759,7 +257803,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-02:50PM",
+              "days_times": "TR 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -442449,7 +442493,7 @@
           "sections": 50
         }
       ],
-      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
+      "scraped_at": "2026-12-03T06:14:00.703880+00:00",
       "semester_label": "Fall 2026",
       "total_courses": 3243,
       "total_sections": 7794
@@ -460341,7 +460385,7 @@
           "sections": 0
         }
       ],
-      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
+      "scraped_at": "2026-12-03T06:14:00.703880+00:00",
       "semester_label": "Summer 2026",
       "total_courses": 80,
       "total_sections": 739
@@ -472889,7 +472933,7 @@
               "mini": "",
               "days": "MF",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -472899,7 +472943,7 @@
               "mini": "",
               "days": "MF",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -472969,7 +473013,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MF 12:00PM-12:50PM",
+              "days_times": "MF 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -472981,7 +473025,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MF 12:00PM-04:00PM",
+              "days_times": "MF 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -499917,7 +499961,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation Rotation",
               "campus": "Pittsburgh"
@@ -499927,7 +499971,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "04:20PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation Rotation",
               "campus": "Pittsburgh"
@@ -499937,7 +499981,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "08:50PM",
+              "end_time": "07:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -499947,7 +499991,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "07:20PM",
+              "end_time": "08:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -499976,7 +500020,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 02:00PM-02:50PM",
+              "days_times": "MW 02:00PM-04:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation Rotation"
@@ -499988,7 +500032,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 02:00PM-04:20PM",
+              "days_times": "MW 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation Rotation"
@@ -500000,7 +500044,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-08:50PM",
+              "days_times": "MW 06:30PM-07:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500012,7 +500056,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-07:20PM",
+              "days_times": "MW 06:30PM-08:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500268,7 +500312,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500278,16 +500322,6 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode": "In-person only",
-              "campus": "Pittsburgh"
-            },
-            {
-              "section": "B",
-              "mini": "",
-              "days": "TR",
-              "begin_time": "02:00PM",
               "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
@@ -500299,6 +500333,16 @@
               "days": "TR",
               "begin_time": "02:00PM",
               "end_time": "04:50PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person only",
+              "campus": "Pittsburgh"
+            },
+            {
+              "section": "B",
+              "mini": "",
+              "days": "TR",
+              "begin_time": "02:00PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500327,7 +500371,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MW 02:00PM-02:50PM",
+              "days_times": "MW 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500339,19 +500383,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MW 02:00PM-04:50PM",
-              "instructor": "",
-              "location": "Pittsburgh, Pennsylvania",
-              "delivery_mode_raw": "In-person only"
-            },
-            {
-              "semester": "Spring 2026",
-              "semester_code": "S26",
-              "campus": "Pittsburgh",
-              "section": "B",
-              "modality": "In Person",
-              "units": "12",
-              "days_times": "TR 02:00PM-02:50PM",
+              "days_times": "MW 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500364,6 +500396,18 @@
               "modality": "In Person",
               "units": "12",
               "days_times": "TR 02:00PM-04:50PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person only"
+            },
+            {
+              "semester": "Spring 2026",
+              "semester_code": "S26",
+              "campus": "Pittsburgh",
+              "section": "B",
+              "modality": "In Person",
+              "units": "12",
+              "days_times": "TR 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -679410,7 +679454,7 @@
           "sections": 39
         }
       ],
-      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
+      "scraped_at": "2026-12-03T06:14:00.703880+00:00",
       "semester_label": "Spring 2026",
       "total_courses": 3208,
       "total_sections": 7604
@@ -692419,7 +692463,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -692429,7 +692473,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -692527,7 +692571,7 @@
               "section": "D",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-04:00PM",
+              "days_times": "TR 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -692539,7 +692583,7 @@
               "section": "D",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-12:50PM",
+              "days_times": "TR 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -717558,7 +717602,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "08:50PM",
+              "end_time": "07:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -717568,7 +717612,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "07:20PM",
+              "end_time": "08:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -717642,7 +717686,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-08:50PM",
+              "days_times": "MW 06:30PM-07:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -717654,7 +717698,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-07:20PM",
+              "days_times": "MW 06:30PM-08:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -901990,7 +902034,7 @@
           "sections": 37
         }
       ],
-      "scraped_at": "2026-12-02T09:54:11.547255+00:00",
+      "scraped_at": "2026-12-03T06:14:00.703880+00:00",
       "semester_label": "Fall 2025",
       "total_courses": 3213,
       "total_sections": 7760
