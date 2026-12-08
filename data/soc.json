@@ -2,7 +2,7 @@
   "metadata": {
     "source": "Carnegie Mellon University -- Schedule of Classes",
     "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
-    "last_scrape": "2026-12-08T17:39:47.943132+00:00",
+    "last_scrape": "2026-12-08T22:53:55.961364+00:00",
     "semesters_on_form": [
       {
         "code": "S27",
@@ -218951,7 +218951,7 @@
           "sections": 43
         }
       ],
-      "scraped_at": "2026-12-08T17:39:47.943132+00:00",
+      "scraped_at": "2026-12-08T22:53:55.961364+00:00",
       "semester_label": "Spring 2027",
       "total_courses": 3171,
       "total_sections": 7624
@@ -442771,7 +442771,7 @@
           "sections": 50
         }
       ],
-      "scraped_at": "2026-12-08T17:39:47.943132+00:00",
+      "scraped_at": "2026-12-08T22:53:55.961364+00:00",
       "semester_label": "Fall 2026",
       "total_courses": 3243,
       "total_sections": 7794
@@ -460663,7 +460663,7 @@
           "sections": 0
         }
       ],
-      "scraped_at": "2026-12-08T17:39:47.943132+00:00",
+      "scraped_at": "2026-12-08T22:53:55.961364+00:00",
       "semester_label": "Summer 2026",
       "total_courses": 80,
       "total_sections": 739
@@ -679732,7 +679732,7 @@
           "sections": 39
         }
       ],
-      "scraped_at": "2026-12-08T17:39:47.943132+00:00",
+      "scraped_at": "2026-12-08T22:53:55.961364+00:00",
       "semester_label": "Spring 2026",
       "total_courses": 3208,
       "total_sections": 7604
@@ -902312,7 +902312,7 @@
           "sections": 37
         }
       ],
-      "scraped_at": "2026-12-08T17:39:47.943132+00:00",
+      "scraped_at": "2026-12-08T22:53:55.961364+00:00",
       "semester_label": "Fall 2025",
       "total_courses": 3213,
       "total_sections": 7760
