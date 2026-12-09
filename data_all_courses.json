@@ -7806,7 +7806,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 12:00PM-04:00PM",
+          "days_times": "TR 12:00PM-12:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -7818,7 +7818,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 12:00PM-12:50PM",
+          "days_times": "TR 12:00PM-04:00PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21157,7 +21157,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 02:00PM-02:50PM",
+          "days_times": "MW 02:00PM-04:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21169,19 +21169,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 02:00PM-04:20PM",
-          "instructor": "",
-          "location": "Pittsburgh, Pennsylvania",
-          "delivery_mode_raw": "In-person only"
-        },
-        {
-          "semester": "Fall 2026",
-          "semester_code": "F26",
-          "campus": "Pittsburgh",
-          "section": "B",
-          "modality": "In Person",
-          "units": "9",
-          "days_times": "MW 06:30PM-08:50PM",
+          "days_times": "MW 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21194,6 +21182,18 @@
           "modality": "In Person",
           "units": "9",
           "days_times": "MW 06:30PM-07:20PM",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person only"
+        },
+        {
+          "semester": "Fall 2026",
+          "semester_code": "F26",
+          "campus": "Pittsburgh",
+          "section": "B",
+          "modality": "In Person",
+          "units": "9",
+          "days_times": "MW 06:30PM-08:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21253,7 +21253,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 02:00PM-02:50PM",
+          "days_times": "MW 02:00PM-04:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -21265,7 +21265,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "9",
-          "days_times": "MW 02:00PM-04:20PM",
+          "days_times": "MW 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23058,7 +23058,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-04:50PM",
+          "days_times": "TR 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23070,7 +23070,7 @@
           "section": "B",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-02:50PM",
+          "days_times": "TR 02:00PM-04:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23094,7 +23094,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-02:50PM",
+          "days_times": "TR 02:00PM-04:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23106,7 +23106,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-04:50PM",
+          "days_times": "TR 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23190,7 +23190,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-02:50PM",
+          "days_times": "TR 02:00PM-04:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -23202,7 +23202,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "12",
-          "days_times": "TR 02:00PM-04:50PM",
+          "days_times": "TR 02:00PM-02:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person only"
@@ -70798,6 +70798,18 @@
           "semester": "Spring 2027",
           "semester_code": "S27",
           "campus": "Pittsburgh",
+          "section": "G",
+          "modality": "In Person",
+          "units": "9",
+          "days_times": "T 09:00AM-09:50AM",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person Expectation"
+        },
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Pittsburgh",
           "section": "Lec 2",
           "modality": "In Person",
           "units": "9",
@@ -70838,6 +70850,18 @@
           "modality": "In Person",
           "units": "9",
           "days_times": "T 02:00PM-02:50PM",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person Expectation"
+        },
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Pittsburgh",
+          "section": "H",
+          "modality": "In Person",
+          "units": "9",
+          "days_times": "T 10:00AM-10:50AM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation"
@@ -71241,6 +71265,18 @@
           "semester": "Spring 2027"
         },
         {
+          "section": "G",
+          "days": "T",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode": "In-person Expectation",
+          "campus": "Pittsburgh",
+          "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
           "section": "Lec 2",
           "days": "MWF",
           "begin_time": "",
@@ -71278,6 +71314,18 @@
         },
         {
           "section": "F",
+          "days": "T",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode": "In-person Expectation",
+          "campus": "Pittsburgh",
+          "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
+          "section": "H",
           "days": "T",
           "begin_time": "",
           "end_time": "",
@@ -103326,19 +103374,7 @@
           "section": "W3",
           "modality": "Hybrid",
           "units": "3",
-          "days_times": "M 08:00PM-10:00PM",
-          "instructor": "",
-          "location": "Doha, Qatar",
-          "delivery_mode_raw": "In-person + remote"
-        },
-        {
-          "semester": "Spring 2027",
-          "semester_code": "S27",
-          "campus": "Qatar",
-          "section": "W3",
-          "modality": "Hybrid",
-          "units": "3",
-          "days_times": "UWRS 07:00PM-09:00PM",
+          "days_times": "UMWRS 07:00PM-09:00PM",
           "instructor": "",
           "location": "Doha, Qatar",
           "delivery_mode_raw": "In-person + remote"
@@ -103347,19 +103383,7 @@
       "soc_sections": [
         {
           "section": "W3",
-          "days": "M",
-          "begin_time": "",
-          "end_time": "",
-          "location": "Doha, Qatar",
-          "delivery_mode": "In-person + remote",
-          "campus": "Qatar",
-          "modality": "Hybrid",
-          "semester_code": "S27",
-          "semester": "Spring 2027"
-        },
-        {
-          "section": "W3",
-          "days": "UWRS",
+          "days": "UMWRS",
           "begin_time": "",
           "end_time": "",
           "location": "Doha, Qatar",
@@ -312488,7 +312512,7 @@
           "days": "17609",
           "begin_time": "",
           "end_time": "",
-          "location": "6",
+          "location": "3",
           "delivery_mode": "I",
           "campus": "Pittsburgh",
           "modality": "In Person",
@@ -312500,7 +312524,7 @@
           "days": "Remote",
           "begin_time": "",
           "end_time": "",
-          "location": "6",
+          "location": "3",
           "delivery_mode": "12",
           "campus": "Pittsburgh",
           "modality": "In Person",
@@ -312512,7 +312536,7 @@
           "days": "Pittsburgh,",
           "begin_time": "",
           "end_time": "",
-          "location": "6",
+          "location": "3",
           "delivery_mode": "summer",
           "campus": "Pittsburgh",
           "modality": "In Person",
@@ -312962,7 +312986,7 @@
           "units": "summer",
           "days_times": "17609 Internship for Privacy Engineering-summer",
           "instructor": "",
-          "location": "6",
+          "location": "3",
           "delivery_mode_raw": "I"
         },
         {
@@ -312974,7 +312998,7 @@
           "units": "summer",
           "days_times": "Remote only 17630-Prompt Engineering",
           "instructor": "",
-          "location": "6",
+          "location": "3",
           "delivery_mode_raw": "12"
         },
         {
@@ -312986,7 +313010,7 @@
           "units": "summer",
           "days_times": "Pittsburgh, Pennsylvania",
           "instructor": "",
-          "location": "6",
+          "location": "3",
           "delivery_mode_raw": "summer"
         },
         {
@@ -571044,6 +571068,18 @@
           "semester": "Spring 2027"
         },
         {
+          "section": "C",
+          "days": "T",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode": "In-person Expectation",
+          "campus": "Pittsburgh",
+          "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
           "section": "A",
           "days": "T",
           "begin_time": "",
@@ -571101,6 +571137,18 @@
           "modality": "In Person",
           "units": "3",
           "days_times": "T 11:00AM-11:50AM",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person Expectation"
+        },
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Pittsburgh",
+          "section": "C",
+          "modality": "In Person",
+          "units": "3",
+          "days_times": "T 12:00PM-12:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation"
@@ -639641,7 +639689,7 @@
           "section": "A",
           "modality": "In Person",
           "units": "6",
-          "days_times": "F 10:30AM-11:50PM",
+          "days_times": "F 10:30AM-11:50AM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation"
@@ -810837,7 +810885,7 @@
       "course_code": "17-609",
       "course_name": "Internship for Privacy Engineering This Section Cancelled",
       "department": "17",
-      "units": 6,
+      "units": 3,
       "description": "",
       "prerequisites": "",
       "offered": [
@@ -810872,7 +810920,7 @@
           "campus": "Pittsburgh",
           "section": "A",
           "modality": "In Person",
-          "units": "6",
+          "units": "3",
           "days_times": "TBA",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
@@ -891410,6 +891458,18 @@
           "semester": "Spring 2027"
         },
         {
+          "section": "B",
+          "days": "TBA",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode": "In-person Expectation",
+          "campus": "Pittsburgh",
+          "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
           "section": "A",
           "days": "TBA",
           "begin_time": "",
@@ -891428,6 +891488,18 @@
           "semester_code": "S27",
           "campus": "Pittsburgh",
           "section": "A",
+          "modality": "In Person",
+          "units": "3-9",
+          "days_times": "TBA",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person Expectation"
+        },
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Pittsburgh",
+          "section": "B",
           "modality": "In Person",
           "units": "3-9",
           "days_times": "TBA",
@@ -902551,6 +902623,30 @@
           "semester": "Spring 2027"
         },
         {
+          "section": "C",
+          "days": "F",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode": "In-person Expectation",
+          "campus": "Pittsburgh",
+          "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
+          "section": "C",
+          "days": "F",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode": "In-person Expectation",
+          "campus": "Pittsburgh",
+          "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        },
+        {
           "section": "A",
           "days": "MW",
           "begin_time": "",
@@ -902596,6 +902692,30 @@
           "modality": "In Person",
           "units": "10",
           "days_times": "MW 02:00PM-04:50PM",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person Expectation"
+        },
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Pittsburgh",
+          "section": "C",
+          "modality": "In Person",
+          "units": "10",
+          "days_times": "F 10:00AM-12:50PM",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person Expectation"
+        },
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Pittsburgh",
+          "section": "C",
+          "modality": "In Person",
+          "units": "10",
+          "days_times": "F 02:00PM-04:50PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
           "delivery_mode_raw": "In-person Expectation"
@@ -972803,7 +972923,7 @@
       "course_code": "82-163",
       "course_name": "Intensive Elementary Italian (I & 2)",
       "department": "82",
-      "units": 12,
+      "units": 15,
       "description": "",
       "prerequisites": "",
       "offered": [
@@ -972838,7 +972958,7 @@
           "campus": "Pittsburgh",
           "section": "A",
           "modality": "In Person",
-          "units": "12",
+          "units": "15",
           "days_times": "MW 11:00AM-12:20PM",
           "instructor": "",
           "location": "Pittsburgh, Pennsylvania",
@@ -978097,6 +978217,56 @@
       ],
       "soc_title": "Life Cycle Management for Architecture Design",
       "soc_department": "Architecture",
+      "soc_ingested": true
+    },
+    {
+      "course_code": "15-929",
+      "course_name": "Special Topics: Recent Advances in Computer Science",
+      "department": "15",
+      "units": 3,
+      "description": "",
+      "prerequisites": "",
+      "offered": [
+        "S27"
+      ],
+      "offered_qatar": false,
+      "offered_pitts": true,
+      "requirements": {
+        "CS": [],
+        "IS": [],
+        "BA": [],
+        "BS": []
+      },
+      "soc_sections": [
+        {
+          "section": "A",
+          "days": "TBA",
+          "begin_time": "",
+          "end_time": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode": "In-person Expectation",
+          "campus": "Pittsburgh",
+          "modality": "In Person",
+          "semester_code": "S27",
+          "semester": "Spring 2027"
+        }
+      ],
+      "offerings": [
+        {
+          "semester": "Spring 2027",
+          "semester_code": "S27",
+          "campus": "Pittsburgh",
+          "section": "A",
+          "modality": "In Person",
+          "units": "3",
+          "days_times": "TBA",
+          "instructor": "",
+          "location": "Pittsburgh, Pennsylvania",
+          "delivery_mode_raw": "In-person Expectation"
+        }
+      ],
+      "soc_title": "Special Topics: Recent Advances in Computer Science",
+      "soc_department": "Computer Science",
       "soc_ingested": true
     }
   ]
