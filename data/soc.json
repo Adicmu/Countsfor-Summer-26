@@ -2,7 +2,7 @@
   "metadata": {
     "source": "Carnegie Mellon University -- Schedule of Classes",
     "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
-    "last_scrape": "2026-12-15T00:32:20.997825+00:00",
+    "last_scrape": "2026-12-15T09:16:13.091247+00:00",
     "semesters_on_form": [
       {
         "code": "S27",
@@ -12519,7 +12519,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -12529,7 +12529,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -12603,7 +12603,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-04:00PM",
+              "days_times": "TR 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -12615,7 +12615,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-12:50PM",
+              "days_times": "TR 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -16704,17 +16704,17 @@
         },
         {
           "course_number": "42636",
-          "title": "Environmental Engineering: Air Pollution",
-          "units": "9",
+          "title": "Special Topics: Neural Sensing and Stimulation",
+          "units": "12",
           "department_code": "BMD",
           "department": "Biomedical Engineering",
           "sections": [
             {
               "section": "A",
               "mini": "",
-              "days": "TBA",
-              "begin_time": "TBA",
-              "end_time": "TBA",
+              "days": "TR",
+              "begin_time": "09:30AM",
+              "end_time": "10:50AM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -16730,8 +16730,8 @@
               "campus": "Pittsburgh",
               "section": "A",
               "modality": "In Person",
-              "units": "9",
-              "days_times": "TBA",
+              "units": "12",
+              "days_times": "TR 09:30AM-10:50AM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -20291,8 +20291,8 @@
               "section": "M3",
               "mini": "Y",
               "days": "M",
-              "begin_time": "08:30PM",
-              "end_time": "09:45PM",
+              "begin_time": "08:15PM",
+              "end_time": "09:30PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "Remote only",
               "campus": "Pittsburgh"
@@ -20309,7 +20309,7 @@
               "section": "M3",
               "modality": "Remote",
               "units": "6",
-              "days_times": "M 08:30PM-09:45PM",
+              "days_times": "M 08:15PM-09:30PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "Remote only"
@@ -39705,7 +39705,7 @@
         },
         {
           "course_number": "06645",
-          "title": "Physicochemical Principles of Critical Materials",
+          "title": "Physicochemical Principles of Critical Materials This Section Cancelled",
           "units": "9",
           "department_code": "CHE",
           "department": "Chemical Engineering",
@@ -41865,7 +41865,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -41875,7 +41875,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -41924,7 +41924,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MW 02:00PM-02:50PM",
+              "days_times": "MW 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -41936,7 +41936,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MW 02:00PM-04:50PM",
+              "days_times": "MW 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -69999,7 +69999,7 @@
         },
         {
           "course_number": "54425",
-          "title": "Production Prep: TBA 5 : Directing",
+          "title": "Production Prep: Argonautika : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -70499,7 +70499,7 @@
         },
         {
           "course_number": "54426",
-          "title": "Production Prep: TBA 3 : Directing",
+          "title": "Production Prep: The Killing of Michael X : Directing",
           "units": "6-21",
           "department_code": "DRA",
           "department": "Drama",
@@ -71037,7 +71037,7 @@
         },
         {
           "course_number": "54428",
-          "title": "Production Prep: TBA 6 : Directing",
+          "title": "Production Prep: Witch : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -72079,7 +72079,7 @@
         },
         {
           "course_number": "54439",
-          "title": "Production Prep: TBA 4 : Directing",
+          "title": "Production Prep: Blues for an Alabama Sky : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -73647,7 +73647,7 @@
         },
         {
           "course_number": "54463",
-          "title": "Production Prep: TBA 7 : Directing",
+          "title": "Production Prep: Il Matrimonio Segreto, SOM 2 : Directing",
           "units": "3,6,9,12",
           "department_code": "DRA",
           "department": "Drama",
@@ -74723,7 +74723,7 @@
         },
         {
           "course_number": "54471",
-          "title": "Production Prep: TBA 1 : Directing",
+          "title": "Production Prep: Piano : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -75223,7 +75223,7 @@
         },
         {
           "course_number": "54472",
-          "title": "Production Prep: TBA 8 : Directing",
+          "title": "Production Prep: Lost Girl : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -75723,7 +75723,7 @@
         },
         {
           "course_number": "54474",
-          "title": "Production Prep: TBA 2 : Directing",
+          "title": "Production Prep: A River Runs Through It, SOM 1 : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -80175,7 +80175,7 @@
         },
         {
           "course_number": "54625",
-          "title": "Production Prep: TBA 5 : Directing",
+          "title": "Production Prep: Argonautika : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -80675,7 +80675,7 @@
         },
         {
           "course_number": "54626",
-          "title": "Production Prep: TBA 3 : Directing",
+          "title": "Production Prep: The Killing of Michael X : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -81175,7 +81175,7 @@
         },
         {
           "course_number": "54628",
-          "title": "Production Prep: TBA 6 : Directing",
+          "title": "Production Prep: Witch : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -82207,7 +82207,7 @@
         },
         {
           "course_number": "54639",
-          "title": "Production Prep: TBA 4 : Directing",
+          "title": "Production Prep: Blues for an Alabama Sky : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -83705,7 +83705,7 @@
         },
         {
           "course_number": "54663",
-          "title": "Production Prep: TBA 7 : Directing",
+          "title": "Production Prep: Il Matrimonio Segreto, SOM 2 : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -84803,7 +84803,7 @@
         },
         {
           "course_number": "54671",
-          "title": "Production Prep: TBA 1 : Directing",
+          "title": "Production Prep: Piano : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -85303,7 +85303,7 @@
         },
         {
           "course_number": "54672",
-          "title": "Production Prep: TBA 8 : Directing",
+          "title": "Production Prep: Lost Girl : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -85803,7 +85803,7 @@
         },
         {
           "course_number": "54674",
-          "title": "Production Prep: TBA 2 : Directing",
+          "title": "Production Prep: A River Runs Through It, SOM 1 : Directing",
           "units": "VAR",
           "department_code": "DRA",
           "department": "Drama",
@@ -87091,7 +87091,7 @@
         },
         {
           "course_number": "54730",
-          "title": "Writing the Opera Libretto.",
+          "title": "Writing the Opera Libretto",
           "units": "6",
           "department_code": "DRA",
           "department": "Drama",
@@ -115900,6 +115900,44 @@
           "semester_code": "S27"
         },
         {
+          "course_number": "79185",
+          "title": "The Politics and Art of Memory:  Current Trends",
+          "units": "6",
+          "department_code": "HIS",
+          "department": "History",
+          "sections": [
+            {
+              "section": "A4",
+              "mini": "Y",
+              "days": "MW",
+              "begin_time": "02:00PM",
+              "end_time": "03:20PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A4",
+              "modality": "In Person",
+              "units": "6",
+              "days_times": "MW 02:00PM-03:20PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
           "course_number": "79198",
           "title": "Research Training: History : Voting Rights in the United States",
           "units": "9",
@@ -116407,7 +116445,7 @@
         },
         {
           "course_number": "79236",
-          "title": "Gender and Sexuality in Eastern Europe",
+          "title": "Gender and Sexuality in Eastern Europe This Section Cancelled",
           "units": "9",
           "department_code": "HIS",
           "department": "History",
@@ -117114,16 +117152,16 @@
         {
           "course_number": "79320",
           "title": "Women, Politics, and Protest",
-          "units": "9",
+          "units": "6",
           "department_code": "HIS",
           "department": "History",
           "sections": [
             {
-              "section": "A",
-              "mini": "",
+              "section": "A4",
+              "mini": "Y",
               "days": "MW",
-              "begin_time": "09:30AM",
-              "end_time": "10:50AM",
+              "begin_time": "11:00AM",
+              "end_time": "12:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation",
               "campus": "Pittsburgh"
@@ -117137,10 +117175,10 @@
               "semester": "Spring 2027",
               "semester_code": "S27",
               "campus": "Pittsburgh",
-              "section": "A",
+              "section": "A4",
               "modality": "In Person",
-              "units": "9",
-              "days_times": "MW 09:30AM-10:50AM",
+              "units": "6",
+              "days_times": "MW 11:00AM-12:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -127138,6 +127176,44 @@
               "modality": "In Person",
               "units": "6",
               "days_times": "TR 11:00AM-12:20PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
+          "course_number": "95799",
+          "title": "Linux and Open Source",
+          "units": "6",
+          "department_code": "ISM",
+          "department": "Information Systems:Sch of IS & Mgt",
+          "sections": [
+            {
+              "section": "A4",
+              "mini": "Y",
+              "days": "W",
+              "begin_time": "06:30PM",
+              "end_time": "09:20PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A4",
+              "modality": "In Person",
+              "units": "6",
+              "days_times": "W 06:30PM-09:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation"
@@ -145680,7 +145756,7 @@
             {
               "section": "A",
               "mini": "",
-              "days": "MW",
+              "days": "W",
               "begin_time": "10:00AM",
               "end_time": "11:50AM",
               "location": "Pittsburgh, Pennsylvania",
@@ -145711,7 +145787,7 @@
               "section": "A",
               "modality": "Hybrid",
               "units": "VAR",
-              "days_times": "MW 10:00AM-11:50AM",
+              "days_times": "W 10:00AM-11:50AM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-Person + Technology"
@@ -198563,6 +198639,44 @@
           "semester_code": "S27"
         },
         {
+          "course_number": "85456",
+          "title": "Relationships",
+          "units": "9",
+          "department_code": "PSY",
+          "department": "Psychology",
+          "sections": [
+            {
+              "section": "A",
+              "mini": "",
+              "days": "TR",
+              "begin_time": "02:00PM",
+              "end_time": "03:20PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A",
+              "modality": "In Person",
+              "units": "9",
+              "days_times": "TR 02:00PM-03:20PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
           "course_number": "85471",
           "title": "How the Brain Makes Meaning",
           "units": "9",
@@ -200086,6 +200200,44 @@
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
+            }
+          ],
+          "semester": "Spring 2027",
+          "semester_code": "S27"
+        },
+        {
+          "course_number": "85856",
+          "title": "Relationships",
+          "units": "VAR",
+          "department_code": "PSY",
+          "department": "Psychology",
+          "sections": [
+            {
+              "section": "A",
+              "mini": "",
+              "days": "TR",
+              "begin_time": "02:00PM",
+              "end_time": "03:20PM",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode": "In-person Expectation",
+              "campus": "Pittsburgh"
+            }
+          ],
+          "campus": [
+            "Pittsburgh"
+          ],
+          "offerings": [
+            {
+              "semester": "Spring 2027",
+              "semester_code": "S27",
+              "campus": "Pittsburgh",
+              "section": "A",
+              "modality": "In Person",
+              "units": "VAR",
+              "days_times": "TR 02:00PM-03:20PM",
+              "instructor": "",
+              "location": "Pittsburgh, Pennsylvania",
+              "delivery_mode_raw": "In-person Expectation"
             }
           ],
           "semester": "Spring 2027",
@@ -210672,7 +210824,7 @@
             {
               "section": "A",
               "mini": "",
-              "days": "M",
+              "days": "R",
               "begin_time": "07:30PM",
               "end_time": "08:30PM",
               "location": "Pittsburgh, Pennsylvania",
@@ -210691,7 +210843,7 @@
               "section": "A",
               "modality": "Remote",
               "units": "3",
-              "days_times": "M 07:30PM-08:30PM",
+              "days_times": "R 07:30PM-08:30PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "Remote only"
@@ -218997,8 +219149,8 @@
         {
           "code": "HIS",
           "name": "History",
-          "courses": 67,
-          "sections": 120
+          "courses": 68,
+          "sections": 121
         },
         {
           "code": "HCI",
@@ -219027,8 +219179,8 @@
         {
           "code": "ISM",
           "name": "Information Systems:Sch of IS & Mgt",
-          "courses": 55,
-          "sections": 140
+          "courses": 56,
+          "sections": 141
         },
         {
           "code": "III",
@@ -219123,8 +219275,8 @@
         {
           "code": "PSY",
           "name": "Psychology",
-          "courses": 56,
-          "sections": 104
+          "courses": 58,
+          "sections": 106
         },
         {
           "code": "PMP",
@@ -219181,10 +219333,10 @@
           "sections": 43
         }
       ],
-      "scraped_at": "2026-12-15T00:32:20.997825+00:00",
+      "scraped_at": "2026-12-15T09:16:13.091247+00:00",
       "semester_label": "Spring 2027",
-      "total_courses": 3173,
-      "total_sections": 7633
+      "total_courses": 3177,
+      "total_sections": 7637
     },
     "F26": {
       "courses": [
@@ -257840,7 +257992,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "07:20PM",
+              "end_time": "08:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -257850,7 +258002,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "08:50PM",
+              "end_time": "07:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -257924,7 +258076,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-07:20PM",
+              "days_times": "MW 06:30PM-08:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -257936,7 +258088,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-08:50PM",
+              "days_times": "MW 06:30PM-07:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -258260,7 +258412,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -258270,7 +258422,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -258299,7 +258451,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-04:50PM",
+              "days_times": "TR 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -258311,7 +258463,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-02:50PM",
+              "days_times": "TR 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -443001,7 +443153,7 @@
           "sections": 50
         }
       ],
-      "scraped_at": "2026-12-15T00:32:20.997825+00:00",
+      "scraped_at": "2026-12-15T09:16:13.091247+00:00",
       "semester_label": "Fall 2026",
       "total_courses": 3243,
       "total_sections": 7794
@@ -460893,7 +461045,7 @@
           "sections": 0
         }
       ],
-      "scraped_at": "2026-12-15T00:32:20.997825+00:00",
+      "scraped_at": "2026-12-15T09:16:13.091247+00:00",
       "semester_label": "Summer 2026",
       "total_courses": 80,
       "total_sections": 739
@@ -473441,7 +473593,7 @@
               "mini": "",
               "days": "MF",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -473451,7 +473603,7 @@
               "mini": "",
               "days": "MF",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -473521,7 +473673,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MF 12:00PM-12:50PM",
+              "days_times": "MF 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -473533,7 +473685,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MF 12:00PM-04:00PM",
+              "days_times": "MF 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500469,7 +500621,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "04:20PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation Rotation",
               "campus": "Pittsburgh"
@@ -500479,7 +500631,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person Expectation Rotation",
               "campus": "Pittsburgh"
@@ -500528,7 +500680,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 02:00PM-04:20PM",
+              "days_times": "MW 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation Rotation"
@@ -500540,7 +500692,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 02:00PM-02:50PM",
+              "days_times": "MW 02:00PM-04:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person Expectation Rotation"
@@ -500820,7 +500972,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500830,7 +500982,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -500879,7 +501031,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MW 02:00PM-02:50PM",
+              "days_times": "MW 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -500891,7 +501043,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "MW 02:00PM-04:50PM",
+              "days_times": "MW 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -576748,7 +576900,7 @@
         {
           "course_number": "79320",
           "title": "Women, Politics, and Protest",
-          "units": "9",
+          "units": "6",
           "department_code": "HIS",
           "department": "History",
           "sections": [
@@ -576773,7 +576925,7 @@
               "campus": "Pittsburgh",
               "section": "A",
               "modality": "In Person",
-              "units": "9",
+              "units": "6",
               "days_times": "MW 09:30AM-10:50AM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
@@ -679962,7 +680114,7 @@
           "sections": 39
         }
       ],
-      "scraped_at": "2026-12-15T00:32:20.997825+00:00",
+      "scraped_at": "2026-12-15T09:16:13.091247+00:00",
       "semester_label": "Spring 2026",
       "total_courses": 3208,
       "total_sections": 7604
@@ -692971,7 +693123,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "04:00PM",
+              "end_time": "12:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -692981,7 +693133,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "12:00PM",
-              "end_time": "12:50PM",
+              "end_time": "04:00PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -693079,7 +693231,7 @@
               "section": "D",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-04:00PM",
+              "days_times": "TR 12:00PM-12:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -693091,7 +693243,7 @@
               "section": "D",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 12:00PM-12:50PM",
+              "days_times": "TR 12:00PM-04:00PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -718110,7 +718262,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "07:20PM",
+              "end_time": "08:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -718120,7 +718272,7 @@
               "mini": "",
               "days": "MW",
               "begin_time": "06:30PM",
-              "end_time": "08:50PM",
+              "end_time": "07:20PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -718194,7 +718346,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-07:20PM",
+              "days_times": "MW 06:30PM-08:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -718206,7 +718358,7 @@
               "section": "B",
               "modality": "In Person",
               "units": "9",
-              "days_times": "MW 06:30PM-08:50PM",
+              "days_times": "MW 06:30PM-07:20PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -718492,7 +718644,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "02:50PM",
+              "end_time": "04:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -718502,7 +718654,7 @@
               "mini": "",
               "days": "TR",
               "begin_time": "02:00PM",
-              "end_time": "04:50PM",
+              "end_time": "02:50PM",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode": "In-person only",
               "campus": "Pittsburgh"
@@ -718531,7 +718683,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-02:50PM",
+              "days_times": "TR 02:00PM-04:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -718543,7 +718695,7 @@
               "section": "A",
               "modality": "In Person",
               "units": "12",
-              "days_times": "TR 02:00PM-04:50PM",
+              "days_times": "TR 02:00PM-02:50PM",
               "instructor": "",
               "location": "Pittsburgh, Pennsylvania",
               "delivery_mode_raw": "In-person only"
@@ -902542,7 +902694,7 @@
           "sections": 37
         }
       ],
-      "scraped_at": "2026-12-15T00:32:20.997825+00:00",
+      "scraped_at": "2026-12-15T09:16:13.091247+00:00",
       "semester_label": "Fall 2025",
       "total_courses": 3213,
       "total_sections": 7760
